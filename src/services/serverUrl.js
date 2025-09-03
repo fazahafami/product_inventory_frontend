@@ -1,0 +1,1 @@
+export const serverUrl = 'https://product-inventory-backend-paap.onrender.com'
